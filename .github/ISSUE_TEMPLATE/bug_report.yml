@@ -13,7 +13,7 @@ body:
     attributes:
       label: Версия DeskRift / DeskRift version
       description: Меню пользователя → «О программе» / User menu → "About"
-      placeholder: "0.2.4"
+      placeholder: "0.5.2"
     validations:
       required: true
 
